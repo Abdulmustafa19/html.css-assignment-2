@@ -1,0 +1,163 @@
+body {
+    background-color: rgb(7, 1, 18);
+}
+
+h6.one {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    padding-left: 800px;
+    font-size: medium;
+    line-height: 0%;
+}
+
+h6.two {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(243, 243, 89);
+    padding-left: 20px;
+    line-height: 0.3em;
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    padding-left: 20px;
+    line-height: 0.3em;
+}
+
+h6.three {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(243, 243, 89);
+    padding-left: 20px;
+    line-height: 0.3em;
+}
+
+p.one {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    padding-left: 20px;
+    line-height: 1.5em;
+}
+
+button.one {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 1, 18);
+    background-color: rgb(243, 243, 89);
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+button.two {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(243, 243, 89);
+    background-color: rgb(7, 1, 18);
+    border-color: rgb(243, 243, 89);
+    width: 150px;
+    height: 30px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+div {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 600px;
+    margin-top: 20px;
+}
+
+div h3.one {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 815px;
+    line-height: 2.0em;
+    color: rgb(208, 208, 9);
+}
+
+div h1.one {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 1, 18);
+    padding-left: 780px;
+    line-height: 0.3em;
+}
+
+div p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 1, 18);
+    padding-left: 620px;
+    line-height: 1.5em;
+}
+
+div h3.two {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 815px;
+    line-height: 2.0em;
+    color: rgb(208, 208, 9);
+}
+
+div h1.two {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 1, 18);
+    padding-left: 780px;
+    line-height: 0.3em;
+}
+
+div img.html{
+    width: 90px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 500px;
+}
+
+div img.css{
+    width: 90px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+div img.javascript{
+    width: 90px;
+    height: 100px;
+    margin-top: 20px;
+    margin-left: 130px;
+}
+
+div img.github{
+    width: 90px;
+    height: 100px;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+div div{
+    background-color: rgb(228, 242, 248);
+    width: 100%;
+    height: 190px;
+    margin-top: 20px;
+}
+
+div div h3 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding-left: 805px;
+    line-height: 2.0em;
+    color: rgb(0, 131, 253);
+}
+
+div div h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(7, 1, 18);
+    padding-left: 670px;
+    line-height: 0.3em;
+}
+
+div div button{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+    background-color: rgb(0, 131, 253);
+    width: 150px;
+    height: 40px;
+    border-radius: 5px;
+    margin-left: 800px;
+    border-color: rgb(0, 131, 253);
+
+}
